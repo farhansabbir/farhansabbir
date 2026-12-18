@@ -56,8 +56,5 @@ CKA · CKS · RHCE · VMware VCP · CEH · Google Cloud Engineer · Oracle Solar
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-### GitHub activity
-
-![GitHub contributions over the last year](https://ghchart.rshah.org/295dab/farhansabbir)
 
 ![Profile views](https://komarev.com/ghpvc/?username=farhansabbir&style=flat-square&color=295dab)
