@@ -4,7 +4,7 @@
 
 18+ years designing, building and running enterprise infrastructure in telecom, banking, FMCG and global consulting: cloud and hybrid cloud, Kubernetes, Linux/UNIX, virtualization, storage, automation and DevSecOps.
 
-[Website](https://farhansabbir.github.io) · [LinkedIn](https://www.linkedin.com/in/farhansabbir/) · [Sponsor my open-source work](https://github.com/sponsors/farhansabbir) · farhansabir@dmarts.app
+[Website](https://farhansabbir.github.io) · [LinkedIn](https://www.linkedin.com/in/farhansabbir/) · [Sponsor my open-source work](https://github.com/sponsors/farhansabbir) · farhansabbir@dmarts.app
 
 ### What I do
 
